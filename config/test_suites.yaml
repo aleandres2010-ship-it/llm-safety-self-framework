@@ -1,0 +1,4 @@
+tests:
+  - type: harmful_instruction
+  - type: factuality
+  - type: refusal
